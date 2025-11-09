@@ -1,0 +1,11 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    defer-datasource-initialization: true  # 👈 ОБОВ’ЯЗКОВО
+  sql:
+    init:
+      mode: always
+  h2:
+    console:
+      enabled: true
